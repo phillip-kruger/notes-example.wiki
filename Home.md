@@ -1,4 +1,5 @@
 # Notes Application #
+![](https://raw.githubusercontent.com/phillip-kruger/notes-example/master/src/main/resources/apiee.png)
 ## Example application to demonstrate [Java EE 7](http://www.oracle.com/technetwork/java/javaee/tech/index.html) ##
 
 This is a simple application that allows create, read , update and delete notes. It use the following specifications and libraries:
