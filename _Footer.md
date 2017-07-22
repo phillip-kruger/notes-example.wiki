@@ -1,0 +1,1 @@
+(c) 2017 Phillip Kruger . www.phillip-kruger.com
