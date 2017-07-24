@@ -8,9 +8,10 @@ You need a **Java EE 7 Server**. This has been tested with:
 
 `git clone https://github.com/phillip-kruger/notes-example.git`
 
-### Compile and deploy to running server, example wildfly
+### Compile and deploy to running server
 
-`mvn clean install -Pwildfly`
+`mvn clean install -Pwildfly` or
+`mvn clean install -Ppayara` 
 
 ### The application
 
