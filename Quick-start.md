@@ -1,6 +1,7 @@
 ## Quick start
 You need a **Java EE 7 Server**. This has been tested with:
 * Wildfly 10.1.0
+* Payara 4.1.2.172
 * TODO: Test other
 
 ### Get the code
