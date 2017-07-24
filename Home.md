@@ -28,3 +28,5 @@ TODO:
 * JSON-P 1.0 ([JSR 353](https://jcp.org/en/jsr/detail?id=353))
 * Batch 1.0 ([JSR 352](https://jcp.org/en/jsr/detail?id=352))
 * Concurrency 1.0 ([JSR 236](https://jcp.org/en/jsr/detail?id=236))
+
+## [Quick start](/wiki/Quick-start)
