@@ -12,7 +12,8 @@ You need a **Java EE 7 Server**. This has been tested with:
 ### Compile and deploy to running server
 
 `mvn clean install -Pwildfly` or
-`mvn clean install -Ppayara` 
+`mvn clean install -Ppayara` or 
+`mvn clean install -Ptomee`
 
 ### The application
 
