@@ -29,8 +29,9 @@ Log file to see the CDI Events:
 ### Demo
 * Start the log file in the [stompee ui](http://localhost:8080/notes-example/stompee/)
 * Use the [Swagger UI](http://localhost:8080/notes-example/api/apiee/) to create a note. POST /note/{title}
+![screenshot](https://raw.githubusercontent.com/phillip-kruger/notes-example/master/Screenshot_1.png)
 
-This will create a new note, fire a CDI event that will be visible in the log file, and the Semantic UI will update with the note via websockets
+This will create a new note, fire a CDI event that will be visible in the log file, and the Semantic UI will update with the note via websockets. The note is persisted to a DB.
 
 * Use the [Swagger UI](http://localhost:8080/notes-example/api/apiee/) to delete the note. DELETE /note/{title}
 
