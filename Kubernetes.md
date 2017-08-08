@@ -13,6 +13,9 @@ Example on [Arch Linux](https://www.archlinux.org/) using the [AUR](https://aur.
 
 `packer -S minikube kubectl-bin`
 
+## Minikube
+Create a minikube on your local PC:
+`minikube start --disk-size 50g --memory 4096 --cpus 4`
 
  clone
 https://github.com/deanjameseverett/k8-ces
