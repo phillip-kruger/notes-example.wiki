@@ -41,21 +41,15 @@ You can see if your local (mini) kubernetes is running:
 
 > minikube   Ready     11h       v1.7.0
 
-
-maven-plugin-k8 -> mvn clean install
-
-
-eval $(minikube docker-env)
-
-mvn mmik8:deploy -Pk8
-
-kubectl get deployments
-kubectl get pods
-
-kubectl get services
-
-kubectl port-forward notes-example-deployment-3952107688-0z0n4 8080:8080
-
-minikube ssh - into vm k8
-
-minikube dashboard
+----- TODO:
+* maven-plugin-k8 -> mvn clean install (Get this from m2 central)
+* Dockerfile and other K8 files
+* eval $(minikube docker-env)
+* mvn mmik8:deploy -Pk8
+* kubectl get deployments
+* kubectl get pods
+* kubectl get services
+* kubectl port-forward notes-example-deployment-3952107688-0z0n4 8080:8080
+* minikube ssh - into vm k8
+* minikube addons enable heapster
+* minikube dashboard
