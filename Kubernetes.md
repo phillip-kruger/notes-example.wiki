@@ -1,5 +1,20 @@
 (Thanks to [Dean James-Everett](https://github.com/deanjameseverett) for helping on this)
 
+## Introduction
+Getting this example running on a [Docker](https://www.docker.com/) container inside [Kubernetes](https://kubernetes.io/), or more specifically, [Minikube](https://github.com/kubernetes/minikube)
+
+## Prerequisites
+Install the following on your PC.
+
+* Minikube
+* Kubectl
+
+Example on [Arch Linux](https://www.archlinux.org/) using the [AUR](https://aur.archlinux.org/) and [packer](https://github.com/gavinhungry/packer):
+
+`packer -Ss minikube`
+`packer -Ss kubectl-bin`
+
+
  clone
 https://github.com/deanjameseverett/k8-ces
 
