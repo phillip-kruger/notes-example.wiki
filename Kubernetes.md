@@ -1,4 +1,4 @@
-(Thanks to [Dean James-Everett](https://github.com/deanjameseverett) for helping on this)
+(Thanks to [Dean James-Everett](https://github.com/deanjameseverett) for this)
 
 ## Introduction
 Getting this example running on a [Docker](https://www.docker.com/) container inside [Kubernetes](https://kubernetes.io/), or more specifically, [Minikube](https://github.com/kubernetes/minikube)
