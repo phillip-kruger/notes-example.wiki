@@ -1,1 +1,1 @@
-<a class="twitter-timeline" href="https://twitter.com/phillipkruger">Tweets by phillipkruger</a> <script async src="//platform.twitter.com/widgets.js" charset="utf-8"></script>
+<a href="https://twitter.com/phillipkruger"><img src='https://cdn1.iconfinder.com/data/icons/iconza-circle-social/64/697029-twitter-512.png' height=40> Follow me</a>
