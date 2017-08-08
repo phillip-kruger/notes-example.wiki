@@ -11,8 +11,7 @@ Install the following on your PC.
 
 Example on [Arch Linux](https://www.archlinux.org/) using the [AUR](https://aur.archlinux.org/) and [packer](https://github.com/gavinhungry/packer):
 
-`packer -Ss minikube`
-`packer -Ss kubectl-bin`
+`packer -S minikube kubectl-bin`
 
 
  clone
