@@ -16,6 +16,13 @@ Example on [Arch Linux](https://www.archlinux.org/) using the [AUR](https://aur.
 this will install [minikube AUR](https://aur.archlinux.org/packages/minikube/) and [Kubectl AUR](https://aur.archlinux.org/packages/kubectl-bin/)
 
 ## Minikube
+You can check that minikube is install:
+
+`minikube version`
+
+Example output:
+> minikube version: v0.21.0
+
 Create a minikube on your local PC:
 
 `minikube start --disk-size 50g --memory 4096 --cpus 4`
@@ -29,6 +36,10 @@ You can then stop/start your minikube instance
 You can see if your local (mini) kubernetes is running:
 
 `kubectl get nodes`
+
+> NAME       STATUS    AGE       VERSION
+
+> minikube   Ready     11h       v1.7.0
 
 
 maven-plugin-k8 -> mvn clean install
