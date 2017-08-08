@@ -15,17 +15,18 @@ Example on [Arch Linux](https://www.archlinux.org/) using the [AUR](https://aur.
 
 ## Minikube
 Create a minikube on your local PC:
+
 `minikube start --disk-size 50g --memory 4096 --cpus 4`
 
- clone
-https://github.com/deanjameseverett/k8-ces
+You can then stop/start your minikube instance
 
-setup.sh
+`minikube stop`
 
-minikube stop/start
-minikube start --kubernetes-version v1.7.0
+`minikube start`
 
-kubectl get nodes
+You can see if your local (mini) kubernetes is running:
+
+`kubectl get nodes`
 
 
 maven-plugin-k8 -> mvn clean install
