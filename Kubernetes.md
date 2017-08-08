@@ -13,7 +13,7 @@ Example on [Arch Linux](https://www.archlinux.org/) using the [AUR](https://aur.
 
 `packer -S minikube kubectl-bin`
 
-[minikube AUR](https://aur.archlinux.org/packages/minikube/) and [Kubectl AUR](https://aur.archlinux.org/packages/kubectl-bin/)
+this will install [minikube AUR](https://aur.archlinux.org/packages/minikube/) and [Kubectl AUR](https://aur.archlinux.org/packages/kubectl-bin/)
 
 ## Minikube
 Create a minikube on your local PC:
