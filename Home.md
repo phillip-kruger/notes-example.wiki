@@ -4,3 +4,4 @@ Example application to demonstrate [Java EE 7](http://www.oracle.com/technetwork
 
 * [Overview](wiki/Overview)
 * [Quick start](wiki/Quick-start)
+* [Kubernetes](wiki/Kubernetes)
