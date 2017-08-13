@@ -17,6 +17,9 @@ You need a **Java EE 7 Server**. This has been tested with:
 
 ### The application
 
+JSF UI with Bootstrap
+* [http://localhost:8080/notes-example](http://localhost:8080/notes-example)
+
 Semantic UI with Javascript connecting to Websocket:
 * [http://localhost:8080/notes-example/notes.html](http://localhost:8080/notes-example/notes.html)
 
