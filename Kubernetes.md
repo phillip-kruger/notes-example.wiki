@@ -93,16 +93,17 @@ The following files is used to create the docker image and kubernetes environmen
 The example is now running in Kubernetes. To test it on localhost, you can do a port forward:
 
 1) Get the ports:
-     kubectl get pods
-`
-     NAME                                       READY     STATUS    RESTARTS   AGE
-     notes-example-deployment-811175253-nl3bd   1/1       Running   0          3h
-     notes-example-deployment-811175253-w8rzq   1/1       Running   0          3h
-`
+
+>     kubectl get pods
+
+>     NAME                                       READY     STATUS    RESTARTS   AGE
+>     notes-example-deployment-811175253-nl3bd   1/1       Running   0          3h
+>     notes-example-deployment-811175253-w8rzq   1/1       Running   0          3h
+
 2) Port forward:
-`
-     kubectl port-forward notes-example-deployment-811175253-nl3bd 8080:8080
-`
+
+>     kubectl port-forward notes-example-deployment-811175253-nl3bd 8080:8080
+
 All url's the available locally on 8080
 
 Other Kubectl commands
