@@ -35,7 +35,7 @@ Log file to see the CDI Events:
 * [http://localhost:8080/notes-example/stompee/](http://localhost:8080/notes-example/stompee/)
 
 ### Demo
-* Start the log file in the [stompee ui](http://localhost:8080/notes-example/stompee/)
+* Start the log file in the [stompee ui](http://localhost:8080/notes-example/stompee/index.html)
 * Use the [Swagger UI](http://localhost:8080/notes-example/api/apiee/) to create a note. POST /note/{title}
 ![screenshot](https://raw.githubusercontent.com/phillip-kruger/notes-example/master/Screenshot_1.png)
 
