@@ -26,6 +26,9 @@ Semantic UI with Javascript connecting to Websocket:
 Swagger UI that allow access to REST Endpoints:
 * [http://localhost:8080/notes-example/api/apiee/](http://localhost:8080/notes-example/api/apiee/)
 
+WSDL that defines the SOAP Endpoints:
+* [http://localhost:8080/notes-example/NotesApi?wsdl](http://localhost:8080/notes-example/NotesApi?wsdl)
+
 Log file to see the CDI Events:
 * [http://localhost:8080/notes-example/stompee/](http://localhost:8080/notes-example/stompee/)
 
