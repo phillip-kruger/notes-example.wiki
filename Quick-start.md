@@ -32,7 +32,7 @@ WSDL that defines the SOAP Endpoints:
 * [http://localhost:8080/notes-example/NotesApi?wsdl](http://localhost:8080/notes-example/NotesApi?wsdl)
 
 Log file to see the CDI Events:
-* [http://localhost:8080/notes-example/stompee/](http://localhost:8080/notes-example/stompee/)
+* [http://localhost:8080/notes-example/stompee/](http://localhost:8080/notes-example/stompee/index.html)
 
 ### Demo
 * Start the log file in the [stompee ui](http://localhost:8080/notes-example/stompee/index.html)
