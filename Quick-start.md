@@ -5,7 +5,7 @@ You need a **Java EE 7 Server**. This has been tested with:
 * TomEE Plus 7.0.3
 * TODO: Test other
 
-You can also run this on [wiki/Kubernetes](Kubernetes) as a Docker image
+You can also run this on [Kubernetes](/notes-example/wiki/Kubernetes) as a Docker image
 
 ### Get the code
 
