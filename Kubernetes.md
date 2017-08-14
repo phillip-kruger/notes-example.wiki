@@ -112,3 +112,5 @@ Other Kubectl commands
 * minikube ssh - into vm k8
 * minikube addons enable heapster
 * minikube dashboard
+* kubectl delete service notes-example-service
+* kubectl delete deployment notes-example-deployment
