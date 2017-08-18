@@ -47,7 +47,7 @@ As explained [here](https://kubernetes.io/docs/getting-started-guides/minikube/#
 `eval $(minikube docker-env)`
 
 ## Maven plugin
-Use this (https://github.com/deanjameseverett/maven-plugin-k8) maven plugin to hoot kubernetes deploys in with your maven build:
+Use this (https://github.com/deanjameseverett/maven-plugin-k8) maven plugin to deploy to kubernetes with your maven build:
 
        <profile>
             <id>k8</id>
