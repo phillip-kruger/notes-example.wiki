@@ -1,8 +1,4 @@
-# Notes Application #
-
-## Example application to demonstrate [Java EE 7](http://www.oracle.com/technetwork/java/javaee/tech/index.html) ##
-
-This is a simple application that allows create, read , update and delete notes. 
+## Overview 
 
 ### Specifications
 
