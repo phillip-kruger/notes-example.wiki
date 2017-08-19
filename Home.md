@@ -1,5 +1,5 @@
 # Notes Application #
-![](https://raw.githubusercontent.com/phillip-kruger/notes-example/master/src/main/resources/apiee.png)
+![](https://raw.githubusercontent.com/phillip-kruger/notes-example/master/notes-example.png)
 Example application to demonstrate [Java EE 7](http://www.oracle.com/technetwork/java/javaee/tech/index.html)
 
 * [Overview](wiki/Overview)
