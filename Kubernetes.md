@@ -85,9 +85,9 @@ Use this (https://github.com/deanjameseverett/maven-plugin-k8) maven plugin to d
 Doing a `mvn clean install -Dk8` will deploy the docker image to kubernetes.
 
 The following files is used to create the docker image and kubernetes environment:
-* [Dockerfile](https://github.com/phillip-kruger/notes-example/blob/master/src/main/docker/Dockerfile)
-* [service.yml](https://github.com/phillip-kruger/notes-example/blob/master/src/main/k8/service.yml)
-* [deployment.yml](https://github.com/phillip-kruger/notes-example/blob/master/src/main/k8/deployment.yml)
+* [Dockerfile](https://github.com/phillip-kruger/notes-example/notes-application/blob/master/src/main/docker/Dockerfile)
+* [service.yml](https://github.com/phillip-kruger/notes-example/notes-application/blob/master/src/main/k8/service.yml)
+* [deployment.yml](https://github.com/phillip-kruger/notes-example/notes-application/blob/master/src/main/k8/deployment.yml)
 
 ## Running 
 The example is now running in Kubernetes. To test it on localhost, you can do a port forward:
