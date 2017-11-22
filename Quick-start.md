@@ -12,11 +12,21 @@ You can also run this on [Kubernetes](/phillip-kruger/notes-example/wiki/Kuberne
 `git clone https://github.com/phillip-kruger/notes-example.git`
 
 ### Compile and deploy to running server
-
-`cd notes-example/notes-application`
-`mvn clean install -Pwildfly` or
-`mvn clean install -Ppayara` or 
-`mvn clean install -Ptomee`
+**Wildfly**
+```bash
+cd notes-example/notes-application
+mvn clean install -Pwildfly
+```
+**or Payara**
+```bash
+cd notes-example/notes-application
+mvn clean install -Ppayara
+```
+**or TomEE**
+```bash
+cd notes-example/notes-application
+mvn clean install -Ptomee
+```
 
 ### The application
 
