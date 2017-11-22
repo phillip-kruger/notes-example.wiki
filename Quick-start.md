@@ -52,7 +52,7 @@ Log file to see the CDI Events:
 
 This will create a new note, fire a CDI event that will be visible in the log file, and the Semantic UI will update with the note via websockets. The note is persisted to a DB.
 
-* Use the [Swagger UI](http://localhost:8080/notes-applicatione/api/apiee/) to delete the note. DELETE /note/{title}
+* Use the [Swagger UI](http://localhost:8080/notes-application/notes.html) to delete the note. DELETE /note/{title}
 
 This will remove the create note and will update the Semantic UI via websockets
 
